@@ -1,4 +1,9 @@
 # Personal Blog Platform
+## Author
+
+Shynar Balgatay
+SE-2439
+
 ## Project Overview
 
 This project is a personal blog platform built with Node.js, Express.js, and MongoDB. It allows users to:
@@ -219,8 +224,3 @@ MONGO_URI=mongodb+srv://user:pass@cluster.mongodb.net/blog
 JWT_SECRET=your_production_secret
 NEWS_API_KEY=your_api_key
 ```
-
-## Author
-
-Shynar Balgatay
-SE-2439
